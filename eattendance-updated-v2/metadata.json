@@ -1,0 +1,7 @@
+{
+  "name": "eAttendance updated v2",
+  "description": "A modern, cross-platform eAttendance management system for schools compatible with Android and Windows.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
